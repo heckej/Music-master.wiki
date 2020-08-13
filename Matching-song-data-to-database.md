@@ -10,4 +10,4 @@ So, how should we compare the results of two separate Levenshtein measurements? 
 ```
 (|a|+|b|−lev(a,b))/(|a|+|b|)
 ```
-we get a percentage of the similarity of two strings. By comparing the results of this formula, when applied to two separate pairs of strings, we have some idea of how to compare Levenshtein distances.
+we get a percentage of the similarity of two strings. By comparing the results of this formula, when applied to two separate pairs of strings, we have some idea of how to compare Levenshtein distances. However, it seems that this ratio is not useful when one of the strings is the empty string ...
