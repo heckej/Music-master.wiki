@@ -30,3 +30,8 @@ Depending on the _quality of the matches_ in the example above we could say we f
 ## Songs can be unknown.
 Now we'll expand the previous case by recognising actually existing songs that are not in the database. In this case we need some external song information database, say Last.fm. By looking up the song title or artist in an external database (or at least the approximating string which we got), we're able to recognise songs that are not in the database, and use this information to inform the user more comprehensively ('I don't know what you mean.' vs. 'I know that song, but it's not in my collection.'). 
 In case the external database doesn't recognise the song either, we could consider it to be a non-existing song.
+
+A few flow diagrams based on this idea are the following:
+![afbeelding](https://user-images.githubusercontent.com/36644549/90156790-2d65e080-dd8d-11ea-8d48-b6f32877acdd.png)
+
+![afbeelding](https://user-images.githubusercontent.com/36644549/90161397-58ebc980-dd93-11ea-8637-fea46b27a587.png)
