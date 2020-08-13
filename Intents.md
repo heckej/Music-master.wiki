@@ -9,10 +9,10 @@ The intents that can be distinguished by the LUIS model are the following:
    play a song of the detected genre.
 * **PlayByTitle**:
    play the song given by the detected title.
-* **PLayByTitleArtist**:
+* **PlayByTitleArtist**:
    play the song given by the detected title and the detected artist.
 * **PlayRandom**:
-   play some music (can be based on an algorithm that knows about preferred music).
+   play some music (can be based on an algorithm that knows about preferences)
 * **PreviousSong**:
    play the previous song.
 * **StartPlaying**:
