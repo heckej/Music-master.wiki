@@ -1,7 +1,7 @@
 # Intents
 The intents that can be distinguished by the LUIS model are the following:
 * NextSong
-   Play the next song.
+   - Play the next song.
 * None
 * PlayByArtist
    Play a song by the detected artist.
