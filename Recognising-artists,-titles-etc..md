@@ -16,7 +16,7 @@ According to the first invariant, user input should always be treated as somethi
 
 Assuming that a song can be uniquely identified by its title and artist (ignoring several cases in which artists did a remake of their songs etc.), we'll consider both to be equally important, unless one is more alike an existing instance of its type than the other.
 
-*Example*
+**Example**
 > We have a title and an artist name given.
 
 > Let's say there is an artist in the database whose name resembles the given artist name very much.
