@@ -18,9 +18,12 @@ Assuming that a song can be uniquely identified by its title and artist (ignorin
 
 *Example*
 > We have a title and an artist name given.
+
 > Let's say there is an artist in the database whose name resembles the given artist name very much.
+
 > Let's say there is a song in the database whose title resembles the given title relatively well, but not as well as the match between the artist names did.
-> Conclusion: we consider the closest artist name to be the 'true' artist name, and we start looking for a song by that artist. Now we match the title to the best resembling song title by the selected artist.
+
+> *Conclusion*: we consider the closest artist name to be the 'true' artist name, and we start looking for a song by that artist. Now we match the title to the best resembling song title by the selected artist.
 
 Depending on the _quality of the matches_ in the example above we could say we found our song (per definition, even if it is not the song that the user was looking for) or we could say that the search didn't yield any results.
 
