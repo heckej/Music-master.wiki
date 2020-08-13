@@ -8,12 +8,16 @@ Let's assume that a song can be uniquely identified by its `title` and `artist` 
 ## Table designs
 ### Song
 **Key**: song_title + song_artist (unique pair)
+```
 +------------+-------------+------------+------------------+
 | song_title | song_artist | album_title| path_to_song_file|
 +------------+-------------+------------+------------------+
+```
 
 ### Genre
 **Key**: song_title + song_artist (unique pair)
+```
 +------------+-------------+-------+
 | song_title | song_artist | genre |
 +------------+-------------+-------+
+```
