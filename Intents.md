@@ -1,5 +1,5 @@
 # Intents
-The intents that can be distinguished by the LUIS model are the following:
+The intents that should be distinguished by the LUIS model are the following:
 * **NextSong**:
    play the next song.
 * **None**
